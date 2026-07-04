@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# TypeScript
+node_modules/
+dist/
+build/
+*.log
+.npm/
+
+# Sensitive files / OS junk (always ignored)
+.env
+.env.*
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+*.sqlite3
+*.db
+.DS_Store
+*.swp
+.idea/
+.vscode/
